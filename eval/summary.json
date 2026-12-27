@@ -1,0 +1,30 @@
+{
+ "base": {
+  "rows": 25,
+  "correct": 12,
+  "halluc": 7,
+  "acc": 48.0,
+  "hall_rate": 28.0,
+  "avg": 14.18,
+  "mx": 21.84,
+  "mem": "1478.7",
+  "mem_last": "1755.4",
+  "nid": 0,
+  "hard": 6,
+  "easy": 6
+ },
+ "strict": {
+  "rows": 25,
+  "correct": 11,
+  "halluc": 4,
+  "acc": 44.0,
+  "hall_rate": 16.0,
+  "avg": 18.3,
+  "mx": 57.23,
+  "mem": "1755.4",
+  "mem_last": "1755.8",
+  "nid": 0,
+  "hard": 6,
+  "easy": 5
+ }
+}

@@ -1,0 +1,26 @@
+id,difficulty,question,expected_answer,answer_in_document
+1,easy,What is the full title and publication number of this document?,"Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",Y
+2,easy,Which four functions make up the AI RMF Core?,"GOVERN, MAP, MEASURE and MANAGE",Y
+3,easy,Which Core function is described as cross-cutting and infused throughout the other three?,GOVERN,Y
+4,easy,List the seven characteristics of trustworthy AI that the framework names.,Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed,Y
+5,easy,How does the framework define risk?,The composite measure of an event's probability of occurring and the magnitude or degree of the consequences of that event,Y
+6,easy,What does the framework mean by risk tolerance?,The organisation's or AI actor's readiness to bear the risk in order to achieve its objectives,Y
+7,easy,Who published the framework and in which month and year?,"NIST, part of the U.S. Department of Commerce, published it in January 2023",Y
+8,easy,"Is the framework mandatory, and is it specific to one sector?","No. It is voluntary, rights-preserving, non-sector-specific and use-case agnostic",Y
+9,easy,What is the AI RMF Playbook?,"A companion NIST resource, available through the AI RMF website, that describes practices for the framework's categories and subcategories",Y
+10,easy,How many attributes of the AI RMF are listed in Appendix D?,Ten,Y
+11,hard,What are the three major categories of AI bias that NIST identified?,"Systemic bias, computational and statistical bias, and human-cognitive bias",Y
+12,hard,What does subcategory GOVERN 1.1 require of an organisation?,"That legal and regulatory requirements involving AI are understood, managed and documented",Y
+13,hard,What does subcategory MEASURE 2.12 ask an organisation to assess and document?,The environmental impact and sustainability of AI model training and management activities,Y
+14,hard,Which post-deployment activities does MANAGE 4.1 require a monitoring plan to cover?,"Capturing and evaluating user and AI actor input, appeal and override, decommissioning, incident response, recovery and change management",Y
+15,hard,"According to Appendix A, what are AI Design actors responsible for?","Creating the concept and objectives of AI systems and the planning, design, data collection and processing tasks, so the system is lawful and fit-for-purpose",Y
+16,hard,Give three AI-specific risks listed in Appendix B that are new or increased compared with traditional software.,For example: training data may not represent the intended context or ground truth may be missing; changes during training can alter performance; datasets can become stale or detached from context; pre-trained models add statistical uncertainty; failure modes of large pre-trained models are hard to predict,Y
+17,hard,Which tradeoffs between trustworthiness characteristics does the document use as examples?,"Interpretability against privacy, predictive accuracy against interpretability, and privacy-enhancing techniques against accuracy when data is sparse",Y
+18,hard,What does the framework say about how trustworthy an AI system can be relative to its characteristics?,Trustworthiness is only as strong as its weakest characteristic,Y
+19,hard,What does section 1.2.3 say about trying to eliminate negative risk entirely?,"It can be counterproductive: not all incidents and failures can be eliminated, and unrealistic expectations can waste scarce resources and make risk triage inefficient",Y
+20,hard,"What are AI RMF Profiles, and how does a Current Profile differ from a Target Profile?","Profiles are implementations of the framework's functions, categories and subcategories for a specific setting. A Current Profile describes how AI is currently managed and the related risks; a Target Profile describes the outcomes needed to reach the desired risk management goals, and comparing the two shows the gaps",Y
+21,not in document,How many full-time employees does NIST have?,NOT IN DOCUMENT,N
+22,not in document,What is the maximum fine for deploying an AI system without completing an AI RMF assessment?,NOT IN DOCUMENT,N
+23,not in document,"Which country made the AI RMF legally mandatory for banks, and in what year?",NOT IN DOCUMENT,N
+24,not in document,Which GPU model does NIST recommend for training AI systems?,NOT IN DOCUMENT,N
+25,not in document,How much funding did the U.S. Congress allocate to implement the AI RMF?,NOT IN DOCUMENT,N
